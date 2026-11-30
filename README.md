@@ -1,2 +1,7 @@
 # RPI4-project
-졸음감지 시스템
+
+
+Raspberry Pi 4 os LITE
+Python 3.13.5
+Dlib 
+flask
