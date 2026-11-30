@@ -60,7 +60,7 @@ wget https://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
 bzip2 -d shape_predictor_68_face_landmarks.dat.bz2
 ```
 
-`shape_predictor_68_face_landmarks.dat` 파일을 실행 시 현재 작업 폴더에 둔다. 모델은 iBUG 300-W 데이터셋 기반이며 상업적 사용 전 관련 라이선스 및 권한을 확인해야 한다.
+`shape_predictor_68_face_landmarks.dat` 파일을 실행 시 현재 작업 폴더에 둔다.
 
 ## 5. 실행
 
