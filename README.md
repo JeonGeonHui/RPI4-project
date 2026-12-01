@@ -36,7 +36,6 @@ python -m pip install -r requirements.txt
 - `opencv 4.10.0`: 카메라 및 영상 처리
 - `dlib 20.0.1`: 얼굴 및 눈 특징점 검출
 - `Flask 3.1.3`: 실시간 웹 영상 전송
-- 'numpy 2.2.4' 
 - `gpiozero 2.0.1 `, `lgpio 0.6`: GPIO 제어
 
 Dlib은 Raspberry Pi에서 소스 빌드가 필요할 수 있으며 시간이 오래 걸릴 수 있다. 개발 시에는 ARM64/Python 3.13용 `_dlib_pybind11.cpython-313-aarch64-linux-gnu.so`를 크로스 컴파일하여 사용했다. 호환되는 해당 바이너리가 이미 있는 경우 프로젝트 폴더에 넣고 다음 명령으로 나머지 의존성만 설치할 수 있다.
