@@ -72,10 +72,10 @@ bzip2 -d shape_predictor_68_face_landmarks.dat.bz2
 ```bash
 cd ~/프로젝트폴더
 source .dlib-venv/bin/activate
-python camera_web_py
+python camera_web.py
 ```
 
-저장소에 업로드한 Python 파일명이 다르면 해당 파일명으로 실행한다. 버저 종류에 따라 코드의 `kBuzzerType`을 `active` 또는 `passive`로 설정한다.
+ 패시브 버저를 사용할 경우 그래로 실행하면 된다. 액티브 버저의 경우 실행아기 앞서 코드의 `kBuzzerType`을 `passive`로 설정한다.
 
 ```bash
 hostname -I
