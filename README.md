@@ -70,7 +70,9 @@ bzip2 -d shape_predictor_68_face_landmarks.dat.bz2
 ## 5. 실행
 
 ```bash
-python camera_web_blink.py
+cd ~/프로젝트폴더
+source .dlib-venv/bin/activate
+python camera_web_py
 ```
 
 저장소에 업로드한 Python 파일명이 다르면 해당 파일명으로 실행한다. 버저 종류에 따라 코드의 `kBuzzerType`을 `active` 또는 `passive`로 설정한다.
