@@ -75,7 +75,7 @@ source .dlib-venv/bin/activate
 python camera_web.py
 ```
 
- 패시브 버저를 사용할 경우 그래로 실행하면 된다. 액티브 버저의 경우 실행아기 앞서 코드의 `kBuzzerType`을 `passive`로 설정한다.
+ 패시브 버저를 사용할 경우 그래로 실행하면 된다. 액티브 버저의 경우 실행하기 앞서 코드의 `kBuzzerType`을 `passive`로 설정한다.
 
 ```bash
 hostname -I
