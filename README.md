@@ -4,7 +4,6 @@
 
 # Raspberry Pi 기반 웹캠 졸음 감지 시스템
 
-https://github.com/user-attachments/assets/03795d15-e50e-4681-a983-90b6524934cc
 
 USB 웹캠 영상에서 Dlib의 얼굴 특징점을 검출하고 양쪽 눈의 평균 EAR를 계산한다. 눈 감김 누적 시간에 따라 LED와 버저로 경고하며 Flask를 통해 웹 브라우저에서 영상과 상태를 확인할 수 있다.
 
