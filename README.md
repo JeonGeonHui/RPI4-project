@@ -23,24 +23,13 @@ git clone https://github.com/JeonGeonHui/RPI4-project
 cd RPI-4project
 ```
 
-## 2. 시스템 패키지 및 가상환경 설치
+## 2. 시스템 패키지 및  Python 라이브러리 설치
 
 ```bash
 sudo apt update
-sudo apt install -y python3-venv python3-dev build-essential cmake swig liblgpio-dev wget bzip2
-python3 -m venv .dlib-venv
-source .dlib-venv/bin/activate
-python -m pip install --upgrade pip
+sudo apt install python3-opencv python3-lgpio python3-gpiozero python3-flask
+
 ```
-
-## 3. Python 라이브러리 설치
-
-```bash
-sudo apt install python3-opencv &&
-sudo apt install python3-opencv python3-lgpio &&
-python -m pip install -r requirements.txt
-```
-
 - `opencv 4.10.0`: 카메라 및 영상 처리
 - `dlib 20.0.1`: 얼굴 및 눈 특징점 검출
 - `Flask 3.1.3`: 실시간 웹 영상 전송
@@ -58,7 +47,7 @@ python -m pip install opencv-python-headless Flask gpiozero lgpio
 python -c "import cv2, _dlib_pybind11, flask, gpiozero, lgpio; print('OK')"
 ```
 
-## 4. 얼굴 특징점 모델 다운로드
+## 3. 얼굴 특징점 모델 다운로드
 
 프로젝트 폴더에서 다음 명령을 실행한다. 모델이 이미 있다면 생략한다.
 
@@ -69,11 +58,10 @@ bzip2 -d shape_predictor_68_face_landmarks.dat.bz2
 
 `shape_predictor_68_face_landmarks.dat` 파일을 실행 시 현재 작업 폴더에 둔다.
 
-## 5. 실행
+## 4. 실행
 
 ```bash
 cd ~/프로젝트폴더
-source .dlib-venv/bin/activate
 python camera_web.py
 ```
 
