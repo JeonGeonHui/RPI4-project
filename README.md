@@ -35,13 +35,9 @@ sudo apt install python3-opencv python3-lgpio python3-gpiozero python3-flask
 - `Flask 3.1.3`: 실시간 웹 영상 전송
 - `gpiozero 2.0.1 `, `lgpio 0.6`: GPIO 제어
 
-Dlib은 Raspberry Pi에서 소스 빌드가 필요할 수 있으며 시간이 오래 걸릴 수 있다. 그러므로 미리 ARM64/Python 3.13용 `_dlib_pybind11.cpython-313-aarch64-linux-gnu.so`를 준비해두었다. 호환되는 해당 바이너리가 이미 있는 경우 프로젝트 폴더에 넣고 다음 명령으로 나머지 의존성만 설치할 수 있다.
+Dlib은 Raspberry Pi에서 소스 빌드가 필요할 수 있으며 시간이 오래 걸릴 수 있다. 그러므로 미리 ARM64/Python 3.13용 `_dlib_pybind11.cpython-313-aarch64-linux-gnu.so`를 준비해두었다. 호환되는 해당 바이너리가 이미 있는 경우 프로젝트 폴더에 넣어 사용하면 된다.
 
-```bash
-python -m pip install opencv-python-headless Flask gpiozero lgpio
-```
-
-바이너리는 대상 CPU 아키텍처, CPython 버전, glibc 및 libstdc++ 버전과 호환되어야 한다. 설치 확인:
+설치 확인:
 
 ```bash
 python -c "import cv2, _dlib_pybind11, flask, gpiozero, lgpio; print('OK')"
