@@ -19,8 +19,8 @@ USB 웹캠 영상에서 Dlib의 얼굴 특징점을 검출하고 양쪽 눈의 �
 ## 1. 저장소 다운로드
 
 ```bash
-git clone <GitHub 저장소 URL>
-cd <저장소 폴더명>
+git clone https://github.com/JeonGeonHui/RPI4-project
+cd RPI-4project
 ```
 
 ## 2. 시스템 패키지 및 가상환경 설치
