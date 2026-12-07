@@ -36,6 +36,7 @@ python -m pip install --upgrade pip
 ## 3. Python 라이브러리 설치
 
 ```bash
+sudo apt install python3-opencv &&
 python -m pip install -r requirements.txt
 ```
 
