@@ -37,6 +37,7 @@ python -m pip install --upgrade pip
 
 ```bash
 sudo apt install python3-opencv &&
+sudo apt install python3-opencv python3-lgpio &&
 python -m pip install -r requirements.txt
 ```
 
